@@ -1,0 +1,62 @@
+body{
+  background: linear-gradient(#0b1c3f, #1f4c8f);
+  min-height: 100vh;
+  color: white;
+  font-family: Arial;
+  margin:0;
+
+}
+
+.app{
+  padding: 20px;
+
+}
+
+.search{
+  text-align: center;
+  margin-bottom: 30px;
+
+}
+
+input{
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  width: 300px;
+
+}
+
+button{
+  padding: 12px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.dashboard{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.card{
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+
+}
+
+.hourly{
+  display: flex;
+  justify-content: space-around;
+
+}
+
+.week-item{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  
+}
