@@ -1,4 +1,4 @@
-import React, {useState} from "react";
+import {useState} from "react";
 
 function SearchBar({fetchWeather }){
     const [city , setCity] = useState("");

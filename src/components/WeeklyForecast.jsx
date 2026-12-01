@@ -1,5 +1,3 @@
-import React  from "react";
-
 function WeeklyForecast({ forecast}){
     if (!forecast) return null;
 

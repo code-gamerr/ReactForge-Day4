@@ -1,5 +1,3 @@
-import React from "react";
-
 function HourlyForecast({forecast}){
     if (!forecast) return null;
     
@@ -7,7 +5,7 @@ function HourlyForecast({forecast}){
 
     return(
         <div className="card">
-            <h3>Today's Forecast</h3>
+            <h3>Today&apos;s Forecast</h3>
 
             <div className="hourly">
                 {hours.map((item, index) => (

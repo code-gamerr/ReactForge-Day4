@@ -1,5 +1,3 @@
-import React from "react";
-
 function AirCondition({weather}){
     return (
         <div className="card">
