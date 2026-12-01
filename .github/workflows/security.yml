@@ -15,7 +15,7 @@ jobs:
         fetch-depth: 0
     
     - name: Run Gitleaks
-      uses: gitleaks/gitleaks-action@3c0ea1e1a2ed8bd18f7a79f20e779c9cb5b8b89e
+      uses: gitleaks/gitleaks-action@ff98106e4c7b2bc287b24eaf42907196329070c7
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
