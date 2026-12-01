@@ -1,5 +1,3 @@
-import React from "react";
-
 function CurrentWeather ({weather}){
     return(
         <div className="card">
